@@ -4,6 +4,11 @@ updates:
     directory: '/'
     schedule:
       interval: monthly
+    ignore:
+      # dts-cli does not support TypeScript 7 yet
+      - dependency-name: 'typescript'
+        versions:
+          - '>=7'
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:

@@ -59,7 +59,10 @@
     }
   },
   "jest": {
-    "testEnvironment": "jsdom"
+    "testEnvironment": "jsdom",
+    "setupFiles": [
+      "<rootDir>/test/setup.js"
+    ]
   },
   "prettier": {
     "printWidth": 80,
@@ -81,14 +84,14 @@
   ],
   "devDependencies": {
     "@size-limit/preset-small-lib": "^13.0.2",
-    "@types/react": "^18.0.1",
-    "@types/react-dom": "^18.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "cypress": "^15.0.0",
     "dts-cli": "^2.0.5",
     "husky": "^9.0.6",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "react-router-dom": "^6.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
     "size-limit": "^14.1.0",
     "tslib": "^2.3.1",
     "typescript": "^6.0.2"
