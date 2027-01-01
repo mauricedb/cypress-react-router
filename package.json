@@ -86,7 +86,7 @@
     "@size-limit/preset-small-lib": "^13.0.2",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "cypress": "^15.0.0",
+    "cypress": "^16.7.0",
     "dts-cli": "^2.0.5",
     "husky": "^9.0.6",
     "react": "^19.3.1",
